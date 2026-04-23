@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(npx create-vite@latest . --template react)",
+      "Bash(npm init *)",
+      "Bash(npx tailwindcss *)",
+      "Bash(./node_modules/.bin/tailwindcss init *)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:5173)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(pkill -f \"vite --port 5173\")",
+      "Bash(lsof -ti:5173)",
+      "Bash(xargs kill *)",
+      "Bash(netstat -ano)",
+      "Bash(awk '{print $5}')",
+      "Bash(xargs -I{} taskkill //PID {} //F)",
+      "Bash(python3 -c \"from PIL import Image; img = Image.open\\('/c/Users/henri/Pictures/karolinaProfissional.jpeg'\\); print\\(img.size\\)\")",
+      "Bash(python -c \"from PIL import Image; img = Image.open\\('/c/Users/henri/Pictures/karolinaProfissional.jpeg'\\); print\\(img.size\\)\")",
+      "Bash(node -e ' *)"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Cormorant Garamond', serif;
+
+  --color-gold: #b8966e;
+  --color-gold-light: #d4b896;
+  --color-gold-dark: #9a7a56;
+  --color-cream: #faf8f5;
+  --color-blush: #f5ece6;
+  --color-stone: #8b7d74;
+  --color-charcoal: #2c2825;
+  --color-warm-gray: #6b6560;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-cream);
+  color: var(--color-charcoal);
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.text-gold {
+  color: var(--color-gold);
+}
+
+.bg-gold {
+  background-color: var(--color-gold);
+}
+
+.border-gold {
+  border-color: var(--color-gold);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1ede9;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold-light);
+  border-radius: 3px;
+}
+
+/* Gradient overlays */
+.hero-overlay {
+  background: linear-gradient(
+    135deg,
+    rgba(44, 40, 37, 0.65) 0%,
+    rgba(44, 40, 37, 0.3) 50%,
+    rgba(184, 150, 110, 0.15) 100%
+  );
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #b8966e 0%, #d4b896 50%, #b8966e 100%);
+}
+
+/* Divider line */
+.divider {
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+}
