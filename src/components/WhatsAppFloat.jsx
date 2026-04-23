@@ -41,7 +41,7 @@ export default function WhatsAppFloat() {
                 </button>
                 <p className="text-[#2c2825] text-xs font-light leading-relaxed pr-4">
                   Olá! Agende sua{' '}
-                  <strong className="font-medium">avaliação gratuita</strong>{' '}
+                  <strong className="font-medium">avaliação</strong>{' '}
                   agora mesmo. 💛
                 </p>
                 <a
